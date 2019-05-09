@@ -12,7 +12,7 @@ Image, Name               | Demographics                                   |   P
 
 Image, Name               | Demographics                                   |   Psychographics    | Need/Goal
 --------------------------|------------------------------------------------|---------------------|--------------------
-![photo][photo2]  Ling   | 31, Hongkong, Software Enwickler, höheres Einkommen, Digital Native (digital sehr affin), erledigt alles online  | technikinteressiert, reisebegeistert, offen | flexible, bequeme Möglichkeit zur Stadtbesichtigung und Tipps
+![photo][photo2]  Ling   | 31, Hongkong, Software Entwickler, höheres Einkommen, Digital Native (digital sehr affin), erledigt alles online  | technikinteressiert, reisebegeistert, offen | flexible, bequeme Möglichkeit zur Stadtbesichtigung und Tipps
 
 
 [photo2]: https://images.pexels.com/photos/936593/pexels-photo-936593.jpeg?auto=compress&cs=tinysrgb&dpr=2&w=500
@@ -20,6 +20,6 @@ Image, Name               | Demographics                                   |   P
 
 Image, Name               | Demographics                                   |   Psychographics    | Need/Goal
 --------------------------|------------------------------------------------|---------------------|--------------------
-![photo][photo3] Lukas   | 25 Jahre, Student, Karlsruhe, Minijob, Kein eigenes Auto,Digital Natives | Umweltbewusst, Weltoffen, Technikinteressiert | Verringerung der Umweltverschmutzun, Mobilität
+![photo][photo3] Lukas   | 25 Jahre, Student, Karlsruhe, Minijob, Kein eigenes Auto,Digital Native | Umweltbewusst, Weltoffen, Technikinteressiert | Verringerung der Umweltverschmutzun, Mobilität
 
 [photo3]: https://images.pexels.com/photos/1438081/pexels-photo-1438081.jpeg?auto=compress&cs=tinysrgb&dpr=2&w=600
