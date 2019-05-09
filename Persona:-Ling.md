@@ -7,21 +7,3 @@ Image, Name               | Demographics                                   |   P
 
 
 [photo1]: https://www.pexels.com/de-de/foto/arbeit-asiatisch-aufgeregt-blau-936593/
-
-<table>
-<tr>
- <th>Image</th>
- <th>Demographics</th>
- <th>Psychographics</th>
- <th>Need/Goal</th>
-</tr>
-<tr>
-<td>
-
- <img src="https://www.pexels.com/de-de/foto/arbeit-asiatisch-aufgeregt-blau-936593/"/>
-</td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-</table>
