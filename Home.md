@@ -1,4 +1,4 @@
-## ScooterShare
+## ScooterShare: Vision  
 *  **Why?** :  Wir definieren Mobilität neu!
 
 * **How?** : Wir bieten das Rundum-Sorglos-Paket für das ScooterSharing und achten dabei auf Nachhaltigkeit.
