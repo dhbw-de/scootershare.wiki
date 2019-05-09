@@ -18,19 +18,10 @@ Image, Name               | Demographics                                   |   P
 <tr>
 <td>
 
- <img src="https://images.pexels.com/photos/1374545/pexels-photo-1374545.jpeg?auto=compress&cs=tinysrgb&dpr=1&w=350"/>
+ <img src="https://www.pexels.com/de-de/foto/arbeit-asiatisch-aufgeregt-blau-936593/"/>
 </td>
 <td></td>
 <td></td>
 <td></td>
 </tr>
 </table>
-
-## User Story / Epic
-
-[Bikeguard Beispiel](https://github.com/dhbw-de/bikeguard/issues/8)
-
-
-A a **[type of user]**, I want **[goal]**, so I **[some reason]**
-
-As a computer user, I want to backup all my files, so I don't loose any.
