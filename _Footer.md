@@ -12,7 +12,7 @@ Image, Name               | Demographics                                   |   P
 
 Image, Name               | Demographics                                   |   Psychographics    | Need/Goal
 --------------------------|------------------------------------------------|---------------------|--------------------
-![photo][photo2]  Ling   | 31, Hongkong, Software Enwickler, höheres Einkommen, Digital Native, erledigt alles online  | technikinteressiert, reisebegeistert, offen | flexible, bequeme Möglichkeit zur Stadtbesichtigung und Tipps
+![photo][photo2]  Ling   | 31, Hongkong, Software Entwickler, höheres Einkommen, Digital Native, erledigt alles online  | technikinteressiert, reisebegeistert, offen | flexible, bequeme Möglichkeit zur Stadtbesichtigung und Tipps
 
 
 [photo2]: https://images.pexels.com/photos/936593/pexels-photo-936593.jpeg?auto=compress&cs=tinysrgb&dpr=2&w=500
