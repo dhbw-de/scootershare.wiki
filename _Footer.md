@@ -33,6 +33,6 @@ Image, Name               | Demographics                                   |   P
 
 Image, Name               | Demographics                                   |   Psychographics    | Need/Goal
 --------------------------|------------------------------------------------|---------------------|--------------------
-![photo][photo5] Lisa und Julia| 17 und 18 Jahre, Berlin, Schülerinnen, kein Einkommen, auf Städtereise, Digital Natives  | abenteuerfreudig, reisebegeistert, technikaffin, stark auf Social Media vetreten  | andere Varianten eine Stadt zu besichtigen, Routen mit anderen teilen, Fotohotspots erkunden
+![photo][photo5] Lisa und Julia| 17 und 18 Jahre, Berlin, Schülerinnen, kein Einkommen, auf Städtereise, Digital Natives  | abenteuerfreudig, reisebegeistert, technikaffin, stark auf Social Media vertreten  | andere Varianten eine Stadt zu besichtigen, Routen mit anderen teilen, Fotohotspots erkunden
 
 [photo5]: https://images.pexels.com/photos/786801/pexels-photo-786801.jpeg?auto=compress&cs=tinysrgb&dpr=2&w=500
