@@ -30,3 +30,9 @@ Image, Name               | Demographics                                   |   P
 ![photo][photo4] Carina | 40 Jahre, Frankfurt am Main, Fondsmanagerin, über 100.000 Euro, Zeit ist Geld, zeitlicher Druck, digitale Affinität| autoritär, Tendenz zur Rationalität, Angst vor Machtverlust| Schnelligkeit, Flexibilität
 
 [photo4]: https://cdn.pixabay.com/photo/2018/03/01/09/51/within-3190242_1280.jpg
+
+Image, Name               | Demographics                                   |   Psychographics    | Need/Goal
+--------------------------|------------------------------------------------|---------------------|--------------------
+![photo][photo5] Lisa und Julia| 17 und 18 Jahre, Berlin, Schülerinnen, kein Einkommen, als Tourist in Karlsruhe, Digital Natives  | abenteuerfreudig, reisebegeistert, technikaffin, stark auf Social Media vetreten  | andere Varianten eine Stadt zu besichtigen, Routen mit anderen teilen, Fotohotspots erkunden
+
+[photo5]: https://images.pexels.com/photos/786801/pexels-photo-786801.jpeg?auto=compress&cs=tinysrgb&dpr=2&w=500
